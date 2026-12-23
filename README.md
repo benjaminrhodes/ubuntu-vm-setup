@@ -14,7 +14,6 @@ The purpose of this write-up is to provide a comprehensive guide for setting up 
 - Familiarization with Ubuntu and Linux.
 
 ### Tools Used
-[Bullet Points - Remove this afterwards]
 
 - Virtual Box
 - Internet
@@ -26,7 +25,7 @@ The purpose of this write-up is to provide a comprehensive guide for setting up 
 You can follow the steps in my first guide by going through the first 2 steps here https://github.com/benjaminrhodes/windows-virtual-machine-set-up/blob/main/README.md
 
 ## Step 2. Download the ISO file
-Go to https://ubuntu.com/download/desktop and down laod the ISO file.
+Go to https://ubuntu.com/download/desktop and download the ISO file.
 <br>
 ![image](https://github.com/user-attachments/assets/36e2b555-1903-44c5-b888-7d52da08e90d)
 <br>
@@ -43,7 +42,7 @@ Input the Name, File path, and ISO image you are using for the VM(Ubuntu).
 ![image](https://github.com/user-attachments/assets/cf625f9c-1fd2-44f6-b072-09bc9414e514)
 
 ## Step 5. Hardware Configuration
-Input the memory and processor you power you want for your VM. A best practice is to stay within the green zone for both the memory and the processor.
+Input the memory and processor power you want for your VM. A best practice is to stay within the green zone for both the memory and the processor.
 <br>
 ![image](https://github.com/user-attachments/assets/9698d987-af00-431a-beaf-98af31bc9e5b)
 
